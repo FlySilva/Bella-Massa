@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Massa | Pizzaria</title>
+  <meta name="description" content="Pizzaria Bella Massa – massa fresca todos os dias. Veja o cardápio e peça pelo WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a class="topbar__brand" href="#topo">🍕 Bella Massa</a>
+      <nav aria-label="Navegação principal">
+        <a class="topbar__link" href="#cardapio">Cardápio</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="topo" class="hero">
+      <div class="container">
+        <span class="hero__icon" aria-hidden="true">🍕</span>
+        <h1 class="hero__title">Bella Massa</h1>
+        <p class="hero__slogan">Massa fresca todos os dias</p>
+        <a class="btn btn--small" href="#cardapio">Ver cardápio</a>
+      </div>
+    </section>
+
+    <section id="cardapio" class="section">
+      <div class="container">
+        <h2 class="section__title">Cardápio</h2>
+        <p class="section__subtitle">Pizzas grandes, 8 fatias, assadas no forno a lenha.</p>
+
+        <div class="menu">
+          <article class="pizza">
+            <div class="pizza__head">
+              <h3 class="pizza__name">Marguerita</h3>
+              <span class="pizza__price">R$&nbsp;49,90</span>
+            </div>
+            <p class="pizza__ingredients">Molho de tomate, muçarela, tomate fresco, manjericão e azeite.</p>
+          </article>
+
+          <article class="pizza">
+            <div class="pizza__head">
+              <h3 class="pizza__name">Calabresa</h3>
+              <span class="pizza__price">R$&nbsp;47,90</span>
+            </div>
+            <p class="pizza__ingredients">Molho de tomate, muçarela, calabresa fatiada, cebola e orégano.</p>
+          </article>
+
+          <article class="pizza">
+            <div class="pizza__head">
+              <h3 class="pizza__name">Quatro Queijos</h3>
+              <span class="pizza__price">R$&nbsp;56,90</span>
+            </div>
+            <p class="pizza__ingredients">Muçarela, provolone, parmesão e gorgonzola.</p>
+          </article>
+
+          <article class="pizza">
+            <div class="pizza__head">
+              <h3 class="pizza__name">Frango com Catupiry</h3>
+              <span class="pizza__price">R$&nbsp;54,90</span>
+            </div>
+            <p class="pizza__ingredients">Molho de tomate, frango desfiado temperado, Catupiry e milho.</p>
+          </article>
+
+          <article class="pizza">
+            <div class="pizza__head">
+              <h3 class="pizza__name">Portuguesa</h3>
+              <span class="pizza__price">R$&nbsp;55,90</span>
+            </div>
+            <p class="pizza__ingredients">Muçarela, presunto, ovos, cebola, ervilha, azeitonas e orégano.</p>
+          </article>
+
+          <article class="pizza">
+            <div class="pizza__head">
+              <h3 class="pizza__name">Pepperoni</h3>
+              <span class="pizza__price">R$&nbsp;58,90</span>
+            </div>
+            <p class="pizza__ingredients">Molho de tomate, muçarela e pepperoni levemente picante.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="horario" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title">Horário de funcionamento</h2>
+        <ul class="hours">
+          <li><span>Segunda-feira</span><span class="hours__closed">Fechado</span></li>
+          <li><span>Terça a quinta</span><span>18h às 23h</span></li>
+          <li><span>Sexta e sábado</span><span>18h à 0h</span></li>
+          <li><span>Domingo</span><span>18h às 23h</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reserva" class="section">
+      <div class="container">
+        <h2 class="section__title">Reserve sua mesa</h2>
+        <p class="section__subtitle">Preencha os dados e envie. A gente confirma pelo WhatsApp.</p>
+
+        <form id="form-reserva" class="form" novalidate>
+          <div class="form__field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Seu nome" required>
+          </div>
+
+          <div class="form__field">
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel"
+                   placeholder="(11) 91234-5678" required>
+          </div>
+
+          <div class="form__row">
+            <div class="form__field">
+              <label for="pessoas">Nº de pessoas</label>
+              <input id="pessoas" name="pessoas" type="number" inputmode="numeric" min="1" max="30" value="2" required>
+            </div>
+
+            <div class="form__field">
+              <label for="data">Data</label>
+              <input id="data" name="data" type="date" required>
+            </div>
+          </div>
+
+          <p id="form-erro" class="form__error" role="alert" hidden></p>
+
+          <button type="submit" class="btn form__submit">Reservar pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="pedido" class="section cta">
+      <div class="container">
+        <h2 class="section__title">Bateu a fome?</h2>
+        <p class="section__subtitle">Faça seu pedido agora mesmo, é rápido e fácil.</p>
+        <a class="btn btn--whatsapp"
+           href="https://wa.me/5511999990000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20pedido."
+           target="_blank" rel="noopener">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.91-4.45 9.91-9.91A9.87 9.87 0 0 0 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-1.98 1.37-.51.05-.99.24-3.33-.69-2.81-1.11-4.6-3.98-4.74-4.17-.14-.18-1.13-1.5-1.13-2.87 0-1.36.71-2.03.97-2.31.25-.28.55-.35.73-.35l.53.01c.17 0 .4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.28.72 1.19 1.55 1.93 1.07.95 1.97 1.25 2.25 1.39.28.14.44.12.6-.07.16-.19.69-.8.88-1.08.18-.28.37-.23.62-.14.25.09 1.62.76 1.9.9.28.14.46.21.53.32.07.12.07.67-.18 1.37z"/>
+          </svg>
+          Pedir no WhatsApp
+        </a>
+        <p class="cta__phone">(11) 99999-0000</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Pizzaria Bella Massa. Feito com muito queijo.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Formulário de reserva: monta a mensagem e abre o WhatsApp
+    (function () {
+      var WHATSAPP = '5511999990000';
+      var form = document.getElementById('form-reserva');
+      var erro = document.getElementById('form-erro');
+      var campoData = document.getElementById('data');
+
+      // Não deixa escolher uma data que já passou
+      var hoje = new Date();
+      hoje.setMinutes(hoje.getMinutes() - hoje.getTimezoneOffset());
+      campoData.min = hoje.toISOString().slice(0, 10);
+
+      function mostrarErro(texto, campo) {
+        erro.textContent = texto;
+        erro.hidden = false;
+        if (campo) campo.focus();
+      }
+
+      form.addEventListener('submit', function (evento) {
+        evento.preventDefault(); // impede a página de recarregar
+        erro.hidden = true;
+
+        var nome = form.nome.value.trim();
+        var telefone = form.telefone.value.trim();
+        var pessoas = form.pessoas.value;
+        var data = form.data.value; // formato AAAA-MM-DD
+
+        if (!nome) return mostrarErro('Digite seu nome.', form.nome);
+        if (telefone.replace(/\D/g, '').length < 10) return mostrarErro('Digite um telefone com DDD.', form.telefone);
+        if (!pessoas || pessoas < 1) return mostrarErro('Informe quantas pessoas vêm.', form.pessoas);
+        if (!data) return mostrarErro('Escolha a data da reserva.', form.data);
+        if (data < campoData.min) return mostrarErro('Escolha uma data a partir de hoje.', form.data);
+
+        var partes = data.split('-');
+        var diaDaSemana = new Date(partes[0], partes[1] - 1, partes[2]).getDay();
+        if (diaDaSemana === 1) return mostrarErro('Às segundas estamos fechados. Escolha outro dia.', form.data);
+
+        var dataBR = partes[2] + '/' + partes[1] + '/' + partes[0];
+
+        var mensagem =
+          'Olá! Gostaria de reservar uma mesa.\n\n' +
+          'Nome: ' + nome + '\n' +
+          'Telefone: ' + telefone + '\n' +
+          'Pessoas: ' + pessoas + '\n' +
+          'Data: ' + dataBR;
+
+        var link = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(mensagem);
+        var janela = window.open(link, '_blank');
+        if (janela) {
+          janela.opener = null; // segurança: a nova aba não controla o site
+        } else {
+          window.location.href = link; // se o navegador bloquear a nova aba
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
